@@ -1,4 +1,4 @@
-# Retrospectiva 2026, Brazucas Server
+# Retrospectiva BRZ 2026
 
-https://germanbudnikar.github.io/retrospectiva-2026/
+https://germanbudnikar.github.io/retrospectiva-brz-2026/
 
